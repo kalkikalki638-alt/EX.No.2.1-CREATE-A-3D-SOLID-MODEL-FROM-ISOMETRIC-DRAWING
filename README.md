@@ -21,7 +21,6 @@ STEP-3: Select Rectangle > Center Rectangle and click on the Origin point.
 <img width="1065" height="512" alt="Screenshot 2026-11-29 182900" src="https://github.com/user-attachments/assets/4dbe6425-98e3-4abe-a627-e0e0749c9c61" />
 
 STEP-4: Enter dimensions Width 100mm and Height 60mm, then press Enter
-<img width="666" height="612" alt="Screenshot 2026-11-29 183018" src="https://github.com/user-attachments/assets/3991babf-38be-4de5-85df-52657fd8980e" />
 
 STEP-5: Click Finish
 <img width="666" height="612" alt="Screenshot 2026-11-29 183018" src="https://github.com/user-attachments/assets/cd8d6653-fa56-46b3-9e94-f65c38d0a679" />
