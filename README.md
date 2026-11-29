@@ -35,12 +35,18 @@ STEP-12: Draw a 10mm x 10mm square on the left side with a 15mm gap from the edg
 This is the shutter button.
 <img width="773" height="356" alt="Screenshot 2026-11-29 183604" src="https://github.com/user-attachments/assets/8ae4ac5f-1094-43f9-a4ff-1916b5adb86b" />
 STEP-13:On the right side, draw a circle with Diameter 20mm with 15mm gap from the right edge
+
 STEP-14: Click Finish Sketch.
+
 STEP-15: Extrude the left small square by 5mm.
-STEP-16: Extrude the middle trapezoid shape by 15mm. 
+
+STEP-16: Extrude the middle trapezoid shape by 15mm.
 This is the viewfinder block.
+
 STEP-17: Extrude the right side circle by 10mm. This is the mode dial.
+
 STEP-18: Use Modify > Fillet to slightly round the sharp edges of the main body.
+
 STEP-19: Go to Inspect and check all dimensions, then save the model and take an Isometric view screenshot.
 
 
