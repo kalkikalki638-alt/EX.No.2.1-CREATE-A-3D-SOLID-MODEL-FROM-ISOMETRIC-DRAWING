@@ -22,8 +22,8 @@ STEP-3: Select Rectangle > Center Rectangle and click on the Origin point.
 
 STEP-4: Enter dimensions Width 100mm and Height 60mm, then press Enter
 
-STEP-5: Click Finish
-<img width="666" height="612" alt="Screenshot 2026-11-29 183018" src="https://github.com/user-attachments/assets/cd8d6653-fa56-46b3-9e94-f65c38d0a679" />
+STEP5: Click finish sketch
+<img width="666" height="612" alt="Screenshot 2026-11-29 183018" src="https://github.com/user-attachments/assets/1f2995f8-7727-4256-90eb-0c3a3b735aa2" />
 
 STEP-6: Select Extrude, select the rectangle, give distance 30mm and click OK. This is the main body.
 <img width="775" height="650" alt="Screenshot 2026-11-29 183246" src="https://github.com/user-attachments/assets/827b2e45-d7d0-4631-8f0b-a4e91ec82ac3" />
